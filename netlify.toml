@@ -1,0 +1,48 @@
+# Netlify settings for the Cénac Kiné Pilates website.
+# The site is plain HTML/CSS/JS: there is no build step.
+[build]
+  publish = "site"
+  command = ""
+
+# Send www.cenackinepilates.com to cenackinepilates.com.
+[[redirects]]
+  from = "https://www.cenackinepilates.com/*"
+  to = "https://cenackinepilates.com/:splat"
+  status = 301
+  force = true
+
+# Old page addresses from the previous Wix site.
+[[redirects]]
+  from = "/kooi-westgeest-teoh"
+  to = "/praticienne.html"
+  status = 301
+[[redirects]]
+  from = "/kinésitherapie"
+  to = "/prestations.html#kinesitherapie"
+  status = 301
+[[redirects]]
+  from = "/kin%C3%A9sitherapie"
+  to = "/prestations.html#kinesitherapie"
+  status = 301
+[[redirects]]
+  from = "/pilates"
+  to = "/prestations.html#pilates"
+  status = 301
+[[redirects]]
+  from = "/massage"
+  to = "/prestations.html#bien-etre"
+  status = 301
+[[redirects]]
+  from = "/tarifs"
+  to = "/tarifs.html"
+  status = 301
+[[redirects]]
+  from = "/fr/*"
+  to = "/:splat"
+  status = 301
+
+# Long cache for photos, which rarely change.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
