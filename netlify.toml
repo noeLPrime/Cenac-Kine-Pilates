@@ -49,6 +49,10 @@
   from = "/fr/*"
   to = "/:splat"
   status = 301
+[[redirects]]
+  from = "/en/*"
+  to = "/:splat"
+  status = 301
 
 # Long cache for photos, which rarely change.
 [[headers]]
