@@ -32,19 +32,10 @@
   from = "/massage"
   to = "/prestations.html#bien-etre"
   status = 301
-# Tarifs page temporarily hidden: send visitors to Prestations.
-# To restore it, delete these two rules and un-comment the
-# <!--TARIFS ... TARIFS--> links in the pages and sitemap entry.
 [[redirects]]
   from = "/tarifs"
-  to = "/prestations.html"
-  status = 302
-  force = true
-[[redirects]]
-  from = "/tarifs.html"
-  to = "/prestations.html"
-  status = 302
-  force = true
+  to = "/tarifs.html"
+  status = 301
 [[redirects]]
   from = "/fr/*"
   to = "/:splat"
