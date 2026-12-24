@@ -12,8 +12,11 @@ Cénac-et-Saint-Julien: https://cenackinepilates.com
 - `netlify.toml` tells Netlify to publish `site/` and sets a few redirects.
 - The appointment form (`site/rendez-vous.html`) uses Netlify Forms.
   Requests appear in the Netlify dashboard under **Forms** and are emailed
-  to the practice.
-- The domain cenackinepilates.com is registered at Wix and points to Netlify.
+  to the practice. Form detection must stay enabled in Netlify
+  (**Forms → Enable form detection**); if the form is renamed or its fields
+  change, Netlify picks it up on the next deploy.
+- The domain cenackinepilates.com is registered (and renewed) at Wix. Its
+  nameservers point to Netlify DNS, so all its settings are managed in Netlify.
 
 ## Changing something
 
