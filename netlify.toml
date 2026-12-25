@@ -14,37 +14,33 @@
 # Old page addresses from the previous Wix site.
 [[redirects]]
   from = "/kooi-westgeest-teoh"
-  to = "/praticienne.html"
+  to = "/praticienne"
   status = 301
 [[redirects]]
   from = "/kinésitherapie"
-  to = "/kinesitherapie-conventionnee.html"
+  to = "/kinesitherapie-conventionnee"
   status = 301
 [[redirects]]
   from = "/kin%C3%A9sitherapie"
-  to = "/kinesitherapie-conventionnee.html"
+  to = "/kinesitherapie-conventionnee"
   status = 301
 [[redirects]]
   from = "/pilates"
-  to = "/accompagnement-prive.html#pilates"
+  to = "/accompagnement-prive#pilates"
   status = 301
 [[redirects]]
   from = "/massage"
-  to = "/accompagnement-prive.html#bien-etre"
-  status = 301
-[[redirects]]
-  from = "/tarifs"
-  to = "/tarifs.html"
+  to = "/accompagnement-prive#bien-etre"
   status = 301
 # Old Prestations page, split into two pages
 [[redirects]]
   from = "/prestations"
-  to = "/accompagnement-prive.html"
+  to = "/accompagnement-prive"
   status = 301
   force = true
 [[redirects]]
   from = "/prestations.html"
-  to = "/accompagnement-prive.html"
+  to = "/accompagnement-prive"
   status = 301
   force = true
 [[redirects]]
