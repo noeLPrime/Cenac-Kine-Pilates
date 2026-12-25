@@ -27,3 +27,4 @@
 .price-card-wide{grid-column:1/-1}
 .price-card table{table-layout:fixed}.price-card thead th:first-child,.price-card tbody th{width:40%}.price-card thead th:not(:first-child){width:20%}
 .price-legend{margin-top:20px;font-size:13px;color:var(--muted)}
+.price-legend p{margin:0}.price-legend p+p{margin-top:4px}.price-star{margin-left:2px}
