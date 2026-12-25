@@ -18,24 +18,35 @@
   status = 301
 [[redirects]]
   from = "/kinésitherapie"
-  to = "/prestations.html#kinesitherapie"
+  to = "/kinesitherapie-conventionnee.html"
   status = 301
 [[redirects]]
   from = "/kin%C3%A9sitherapie"
-  to = "/prestations.html#kinesitherapie"
+  to = "/kinesitherapie-conventionnee.html"
   status = 301
 [[redirects]]
   from = "/pilates"
-  to = "/prestations.html#pilates"
+  to = "/accompagnement-prive.html#pilates"
   status = 301
 [[redirects]]
   from = "/massage"
-  to = "/prestations.html#bien-etre"
+  to = "/accompagnement-prive.html#bien-etre"
   status = 301
 [[redirects]]
   from = "/tarifs"
   to = "/tarifs.html"
   status = 301
+# Old Prestations page, split into two pages
+[[redirects]]
+  from = "/prestations"
+  to = "/accompagnement-prive.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/prestations.html"
+  to = "/accompagnement-prive.html"
+  status = 301
+  force = true
 [[redirects]]
   from = "/fr/*"
   to = "/:splat"
