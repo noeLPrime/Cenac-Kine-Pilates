@@ -25,3 +25,4 @@
 
 .rdv-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .price-card-wide{grid-column:1/-1}
+.price-card table{table-layout:fixed}.price-card thead th:first-child,.price-card tbody th{width:40%}.price-card thead th:not(:first-child){width:20%}
