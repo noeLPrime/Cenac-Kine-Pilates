@@ -54,3 +54,4 @@
 .section-tight{padding-bottom:36px}.modalites{padding-bottom:56px}
 .cards.cards-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.cards.cards-2 .card-image img{height:300px}
 @media(max-width:600px){.cards.cards-2{grid-template-columns:1fr}.cards.cards-2 .card-image img{height:215px}}
+.tarifs-scope{margin-top:10px;font-size:16px}.tarifs-scope a{text-decoration:underline;text-underline-offset:3px}
