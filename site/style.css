@@ -28,3 +28,12 @@
 .price-card table{table-layout:fixed}.price-card thead th:first-child,.price-card tbody th{width:40%}.price-card thead th:not(:first-child){width:20%}
 .price-legend{margin-top:20px;font-size:13px;color:var(--muted)}
 .price-legend p{margin:0}.price-legend p+p{margin-top:4px}.price-star{margin-left:2px}
+
+/* Prestations dropdown */
+.nav-dropdown{position:relative;display:flex;align-items:center}
+.nav-caret{font-size:10px;margin-left:5px}
+.site-header .nav-submenu{display:none;position:absolute;top:100%;left:-18px;flex-direction:column;min-width:250px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px #173b3418;padding:8px;z-index:20}
+.nav-dropdown:hover .nav-submenu,.nav-dropdown:focus-within .nav-submenu{display:flex}
+.site-header .nav-submenu a{padding:11px 14px;border-radius:8px;white-space:nowrap}
+.site-header .nav-submenu a:hover,.site-header .nav-submenu a:focus-visible{background:var(--sage)}
+@media(max-width:740px){.nav-dropdown{flex-direction:column;align-items:flex-start;flex-basis:100%}.nav-caret{display:none}.site-header .nav-submenu{display:flex;position:static;min-width:0;border:0;box-shadow:none;padding:0 0 0 14px;background:none}.site-header .nav-submenu a{padding:8px 7px;font-weight:500}}
